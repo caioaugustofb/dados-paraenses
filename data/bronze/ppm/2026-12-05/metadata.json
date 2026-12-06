@@ -1,0 +1,11 @@
+{
+  "fonte": "ppm",
+  "orgao": "IBGE - Pesquisa da Pecuaria Municipal, tabela SIDRA 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/in%20n3%2015/v/105/p/2007-2025/c79/2670",
+  "coletado_em_utc": "2026-12-05T18:19:20+00:00",
+  "arquivo": "ppm_3939_bovino_PA_2007-2025.json",
+  "formato": "application/json (API SIDRA; primeira linha e o cabecalho)",
+  "licenca": "Dados publicos do IBGE, uso livre com citacao da fonte",
+  "bytes": 830354,
+  "sha256": "6d1dcc8eef8c9f831e7e7e04c0a0b16a2dda5d84e26be59fb9c6b6a4d631c29b"
+}
