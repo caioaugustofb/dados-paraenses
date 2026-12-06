@@ -16,11 +16,22 @@ distribuição e a dinâmica do desmatamento nos municípios do Pará?
 
 ## Como reexecutar do zero
 
-Requisitos: Python 3.13 e acesso à internet (as fontes são baixadas na hora).
+Requisitos: Python 3.11 ou superior (testado no 3.13) e acesso à internet
+(as fontes são baixadas na hora). Para conferir a versão: `python3 --version`
+(macOS/Linux) ou `python --version` (Windows).
+
+macOS / Linux:
 
 ```bash
 pip3 install -r requirements.txt
 python3 run.py
+```
+
+Windows (PowerShell ou Prompt de Comando):
+
+```bash
+python -m pip install -r requirements.txt
+python run.py
 ```
 
 O `run.py` executa, em ordem:
@@ -39,7 +50,7 @@ O `run.py` executa, em ordem:
 Para refazer só silver, gold e notebook a partir da última coleta:
 
 ```bash
-python3 run.py --sem-coleta
+python3 run.py --sem-coleta    # no Windows: python run.py --sem-coleta
 ```
 
 Os dados não ficam no git, porque o pipeline os recria. Só os `metadata.json` da
