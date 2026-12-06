@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# dados sao recriados pelo pipeline; so os metadados da bronze vao para o git
+data/**
+!data/**/
+!data/**/.gitkeep
+!data/bronze/**/metadata.json
