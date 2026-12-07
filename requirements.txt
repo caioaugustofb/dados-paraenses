@@ -4,3 +4,4 @@ pyarrow==25.0.1
 requests==2.34.2
 matplotlib==3.11.2
 jupyter==1.1.1
+scipy==1.18.1

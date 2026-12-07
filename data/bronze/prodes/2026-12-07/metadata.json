@@ -1,0 +1,11 @@
+{
+  "fonte": "prodes",
+  "orgao": "INPE - PRODES Digital (tabela municipal)",
+  "url": "http://www.dpi.inpe.br/prodesdigital/tabelatxt.php?ano=2024&estado=PA&ordem=MUNICIPIO&type=tabela&output=txt",
+  "coletado_em_utc": "2026-12-07T19:36:12+00:00",
+  "arquivo": "prodes_municipal_PA_edicao2024.csv",
+  "formato": "text/csv (UTF-8, separador virgula, formato largo: uma coluna por ano)",
+  "licenca": "CC BY-SA 4.0 (TerraBrasilis/INPE)",
+  "bytes": 33018,
+  "sha256": "71db59fe7becd2a35c3e54d97a4c94c830f1a3944f9ae4c10cc1658feb497beb"
+}
